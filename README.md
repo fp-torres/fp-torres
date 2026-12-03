@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://felipeportfolio.forgedevapps.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=FFD100&center=true&vCenter=true&width=750&height=50&lines=Desenvolvedor+Full+Stack+na+Crase+Sigma;Formado+em+ADS+pela+UVA;Construindo+solu%C3%A7%C3%B5es+do+Front+ao+Back;React+%7C+Angular+%7C+Laravel+%7C+NestJS+%7C+Spring+Boot" alt="Desenvolvedor Full Stack na Crase Sigma, formado em ADS pela UVA"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=FFD100&center=true&vCenter=true&width=750&height=50&lines=Desenvolvedor+Full+Stack+na+Crase+Sigma;Formado+em+ADS+pela+UVA;Projetos+pr%C3%B3prios+em+produ%C3%A7%C3%A3o;Desenvolvendo+com+agentes+de+IA+%28Claude+Code%29;React+%7C+TypeScript+%7C+NestJS+%7C+Python%2FFlask+%7C+Laravel" alt="Desenvolvedor Full Stack na Crase Sigma, formado em ADS pela UVA, com projetos próprios em produção e desenvolvimento com agentes de IA"/>
   </a>
   <br/><br/>
   <a href="https://felipeportfolio.forgedevapps.com"><img src="https://img.shields.io/badge/🌐_Portfólio-Online-ffd100?style=for-the-badge&labelColor=1a1f2e" alt="Portfólio"/></a>
@@ -18,11 +18,10 @@
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="Olá"> &nbsp;Sobre Mim
 
-Olá! Sou o **Felipe**, desenvolvedor Full Stack na **Crase Sigma** e formado em **Análise e Desenvolvimento de Sistemas** pela UVA. Trabalho de ponta a ponta, da interface à API e ao banco de dados, e hoje atuo em sistemas corporativos em produção, como um emissor de **NFS-e Nacional** com assinatura digital de XML e processamento em lote.
+Olá! Sou o **Felipe**, desenvolvedor Full Stack na **Crase Sigma** e formado em **Análise e Desenvolvimento de Sistemas** pela UVA. Trabalho de ponta a ponta, da interface à API e ao banco de dados, e hoje atuo em sistemas corporativos em produção, como um emissor de **NFS-e Nacional** com assinatura digital de XML e processamento em lote. Fora do trabalho, coloco produtos próprios no ar, como o **RouteFlow**, e uso agentes de IA (**Claude Code**) para planejar, implementar e testar, revisando cada mudança antes de ir para produção.
 
 ```yaml
 nome: Felipe Torres
-idade: 23
 localização: Rio de Janeiro, Brasil
 atualmente:
   empresa: Crase Sigma
@@ -31,7 +30,8 @@ formação:
   curso: Tecnólogo em Análise e Desenvolvimento de Sistemas
   instituição: UVA (Universidade Veiga de Almeida)
   status: Concluído 🎓
-stack_principal: [React, Angular, NestJS, Laravel, Spring Boot]
+stack_principal: [React, TypeScript, Node.js/NestJS, Python/Flask, PHP/Laravel]
+ia: Agentes de IA (Claude Code), com revisão humana de cada mudança
 foco: Aplicações robustas, escaláveis e com código limpo
 objetivo: Unir frameworks modernos com a estabilidade de sistemas corporativos
 ```
@@ -40,7 +40,7 @@ objetivo: Unir frameworks modernos com a estabilidade de sistemas corporativos
 <summary><b>🌎 English version</b></summary>
 <br/>
 
-Hi! I'm **Felipe Torres**, a Full Stack Developer at **Crase Sigma** based in Rio de Janeiro, Brazil, with a degree in **Systems Analysis and Development** from UVA. I build applications end to end, from the UI to the API and the database, with a focus on robust, scalable and clean code. Today I work on enterprise systems running in production, such as an issuer for Brazil's national **electronic service invoice (NFS-e)**, with digital XML signing and batch processing.
+Hi! I'm **Felipe Torres**, a Full Stack Developer at **Crase Sigma** based in Rio de Janeiro, Brazil, with a degree in **Systems Analysis and Development** from UVA. I build applications end to end, from the UI to the API and the database, with a focus on robust, scalable and clean code. Today I work on enterprise systems running in production, such as an issuer for Brazil's national **electronic service invoice (NFS-e)**, with digital XML signing and batch processing. Outside work I ship my own products, such as **RouteFlow**, and I use AI agents (**Claude Code**) to plan, implement and test, reviewing every change before it goes to production.
 
 </details>
 
@@ -56,7 +56,7 @@ Hi! I'm **Felipe Torres**, a Full Stack Developer at **Crase Sigma** based in Ri
   </tr>
   <tr>
     <td align="center"><b>⚙️ Back-end</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,nestjs,php,laravel,java,spring,kotlin,python,flask" alt="Node.js, NestJS, PHP, Laravel, Java, Spring Boot, Kotlin, Python e Flask"/></td>
+    <td><img src="https://skillicons.dev/icons?i=python,flask,nodejs,nestjs,php,laravel,java,spring" alt="Python, Flask, Node.js, NestJS, PHP, Laravel, Java e Spring Boot"/></td>
   </tr>
   <tr>
     <td align="center"><b>🧰 Dados &amp; Ferramentas</b></td>
@@ -92,7 +92,67 @@ Backend **Flask** e frontend **React/Vite** compartilhando o mesmo núcleo **Pyt
 ![XML](https://img.shields.io/badge/XML-0060AC?style=flat-square)
 ![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=flat-square&logo=gunicorn&logoColor=white)
 
+
 </td>
+<td width="50%" valign="top">
+
+### 🗺️ [RouteFlow](https://routeflow.forgedevapps.com)
+**SaaS multiempresa para equipes de campo**
+
+![Projeto solo, em produção](https://img.shields.io/badge/🚀_projeto_solo-em_produção-ffd100?style=flat-square&labelColor=1a1f2e)
+
+- 🗓️ Roteiros e rotas em transporte público
+- 📸 Visitas com fotos e relatórios
+- 💳 Planos e cobrança com **Stripe** (webhook com assinatura validada e baixa idempotente)
+- 🐳 **Docker** numa VPS, com CI/CD, testes, rollback automático e backups diários
+
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![React 19](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+🔗 **[Ver online](https://routeflow.forgedevapps.com)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💰 [Afinances](https://afinances.forgedevapps.com)
+**Controle financeiro multiusuário, desenvolvido em dupla**
+
+- 📥 Contas a pagar e a receber
+- 🔁 Parcelas e recorrências
+- 👥 Vários usuários na mesma conta
+
+![React 19](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+
+🔗 **[Ver online](https://afinances.forgedevapps.com)**
+
+</td>
+<td width="50%" valign="top">
+
+### ⚽ [Escalado](https://escalado.forgedevapps.com)
+**App para organizar peladas, desenvolvido em dupla**
+
+- ✅ Lista de presença e de espera
+- 📍 Check-in no campo
+- 🎲 Sorteio dos times
+- 🏆 Placar ao vivo e votação do MVP
+
+![Laravel 12](https://img.shields.io/badge/Laravel_12-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![React 19](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+🔗 **[Ver online](https://escalado.forgedevapps.com)**
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🍔 [TorresBurgers](https://github.com/fp-torres/TorresBurguers)
@@ -113,9 +173,8 @@ Backend **Flask** e frontend **React/Vite** compartilhando o mesmo núcleo **Pyt
 ![Sharp](https://img.shields.io/badge/Sharp-99CC00?style=flat-square)
 ![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square)
 
+
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🔎 [OmniDex](https://github.com/fp-torres/OmniDex)
@@ -135,10 +194,13 @@ Backend **Flask** e frontend **React/Vite** compartilhando o mesmo núcleo **Pyt
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
 
+
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### 🌐 [Portfólio Interativo v3.0](https://github.com/fp-torres/felipeportfolio2.0)
+### 🌐 [Portfólio Interativo](https://github.com/fp-torres/felipeportfolio2.0)
 **Aplicação híbrida com API própria**
 
 - 🌎 Bilíngue (PT/EN)
@@ -157,20 +219,22 @@ Backend **Flask** e frontend **React/Vite** compartilhando o mesmo núcleo **Pyt
 
 🔗 **[Ver online](https://felipeportfolio.forgedevapps.com)**
 
+
 </td>
-</tr>
-<tr>
-<td colspan="2" align="center" valign="top">
+<td width="50%" valign="top">
 
 ### 🏢 [ForgeDevApps](https://forgedevapps.com)
 **Site institucional em React + TypeScript**
 
 Plataforma institucional moderna, focada em conversão e performance.
 
+🔗 **[Ver online](https://forgedevapps.com)**
+
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Twind/Tailwind CSS](https://img.shields.io/badge/Twind%2FTailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
 
 </td>
 </tr>
@@ -185,7 +249,6 @@ Plataforma institucional moderna, focada em conversão e performance.
   <br/><br/>
   <img src="https://streak-stats.demolab.com?user=fp-torres&theme=tokyonight&hide_border=true&ring=ffd100&fire=ffd100&currStreakLabel=ffd100&locale=pt_BR" alt="Sequência de contribuições"/>
   <br/><br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fp-torres&theme=tokyonight" alt="Repositórios por linguagem"/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=fp-torres&theme=tokyonight&utcOffset=-3" alt="Horários mais produtivos"/>
   <br/><br/>
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=fp-torres&theme=tokyo-night&hide_border=true&area=true&color=ffd100&line=ffd100&point=ffffff&custom_title=Atividade%20no%20GitHub" width="100%" alt="Gráfico de atividade no GitHub"/>
