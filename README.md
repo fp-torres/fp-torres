@@ -251,8 +251,6 @@ Plataforma institucional moderna, focada em conversão e performance.
   <br/><br/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=fp-torres&theme=tokyonight&utcOffset=-3" alt="Horários mais produtivos"/>
   <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fp-torres&theme=tokyo-night&hide_border=true&area=true&color=ffd100&line=ffd100&point=ffffff&custom_title=Atividade%20no%20GitHub" width="100%" alt="Gráfico de atividade no GitHub"/>
-  <br/><br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fp-torres/fp-torres/output/github-snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fp-torres/fp-torres/output/github-snake.svg"/>
